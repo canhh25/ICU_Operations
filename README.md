@@ -53,15 +53,23 @@ Power BI report (`dashboard.pbix`, 8 pages): Overview, By hour, Length of stay, 
 
 ![Dashboard Overview](docs/images/dash_overview.png)
 
-### 2. ICU admissions and discharges by hour
+### 2. Patient Flow
 
-![Hourly Analysis](docs/images/dash_hourly.png)
+![Patient Flow](docs/images/dash_patient_flow.png)
 
-### 3. Length of stay analysis
+### 3. Hourly Capacity and Demand
+
+![Hourly Capacity and Demand](docs/images/dash_hourly.png)
+
+### 4. Length of Stay
 
 ![Length of Stay Analysis](docs/images/dash_los.png)
 
-### 4. Statistical analysis
+### 5. Patient Profile
+
+![Patient Profile](docs/images/dash_patient_profile.png)
+
+### 6. Statistical Analysis
 
 ![Statistical Analysis](docs/images/dash_stats.png)
 
@@ -93,18 +101,19 @@ Power BI report (`dashboard.pbix`, 8 pages): Overview, By hour, Length of stay, 
 
 ```text
 .
-├── README.md
-├── dashboard.pbix
+ICU_Operations/
 ├── docs/
-│   ├── BI_Slide.pptx
 │   └── images/
 │       ├── data_model.png
 │       ├── dash_overview.png
+│       ├── dash_patient_flow.png
 │       ├── dash_hourly.png
 │       ├── dash_los.png
+│       ├── dash_patient_profile.png
 │       └── dash_stats.png
-└── notebooks/
-    └── # Analysis of 24-hour features vs LOS (Spearman)
+├── README.md
+├── dashboard.pbix
+└── BI Slide.pptx
 ```
 
 The Power BI file and Parquet tables are not committed because they contain MIMIC-IV derived data.
